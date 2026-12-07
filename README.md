@@ -19,7 +19,7 @@ AI coding tools multiply output. They do not multiply judgment, and they do not 
 9. **Teach the AI. Learn from It.** Better context, examples, and corrections flow down. Quizzing, explanation, and review flow back up.
 10. **No Secrets. No Shortcuts. Sign Your Work.** No private data in prompts, no claiming AI work as solely yours, and know when not to use it at all.
 
-The full normative text, with RFC 2119 requirement language and conformance rules, is in [SPEC.md](SPEC.md).
+The full normative text, with RFC 2119 requirement language and conformance rules, is in [SPEC.md](SPEC.md). SPEC.md is the authoritative text of the standard (currently v1.1.0); the charter presentation at mdlivingston.com and other renderings are informative, and SPEC.md governs where they differ.
 
 ## Adopt it
 
